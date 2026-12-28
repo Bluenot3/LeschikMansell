@@ -1,0 +1,276 @@
+/* The family register — chased gilt, midnight enamel and small silk place markers. */
+body.tree{background:#06121c}
+.tree #main{min-width:0}
+.tree .valley{opacity:.29}
+.royal{--edge:#d6a85c;--champ:#ffe5aa;--foil:linear-gradient(125deg,#81532b,#ffe7a7 11%,#b57a31 26%,#ffedbc 43%,#a97936 57%,#ffdb8b 83%,#8a6029);margin:auto;width:min(95.5%,1790px);padding:0 0 60px}
+.mint{display:block;position:absolute;pointer-events:none}
+.heritageHeading,.r-title,.heraldTools,.prune,.readingTree,.readingTree div,.readingTree div span,.waypoints,.subhead{display:flex;align-items:center}
+.heritageHeading{justify-content:space-between;padding:24px 0 22px;gap:12px;width:94%;margin:auto}
+.r-title{gap:1.5rem;align-items:baseline}
+.r-title h1{margin:0;font-size:clamp(2.9rem,4.2vw,4.7rem);letter-spacing:-.04em;white-space:nowrap}
+.r-title h1 em,.wider h2 em{color:var(--gold)}
+.r-title span,.subhead>span,.royal .overline,.kinship>span:first-child,.ped-mini>span{color:var(--gold);font:700 .71rem/1.5 DM,sans-serif;letter-spacing:.135em;text-transform:uppercase}
+.r-title span{display:inline-flex;gap:11px;align-items:center;white-space:nowrap}
+.r-title i{width:4px;height:4px;background:currentColor;transform:rotate(45deg)}
+.heraldTools{gap:10px}
+.heraldTools button,.prune{position:relative;font:400 .94rem/1.2 DM,sans-serif;min-height:44px;border:1px solid #dbba7969;background:#0a1924a1;color:#f8eacf;border-radius:7px;gap:.55em}
+.heraldTools button{padding:0 1.04rem}
+.heraldTools button:hover,.heraldTools button:focus-visible,.heraldTools button[aria-pressed=true],.prune:hover{background-color:#b9883626;border-color:var(--gold)}
+.heraldTools .icon{width:18px;height:18px;color:var(--gold)}
+.prune .icon{pointer-events:none;position:absolute;left:.9rem}
+.prune .icon:last-child{left:auto;right:.65rem;transform:rotate(90deg);width:16px}
+.prune select{appearance:none;cursor:pointer;font:inherit;color:inherit;min-height:42px;border:0;background:transparent;padding:0 2.25rem 0 2.65rem}
+.prune select option{background:#142533;color:white}
+.prune:focus-within{outline:2px solid var(--gold);outline-offset:3px}
+#artFrame{position:relative;width:100%;margin:auto;isolation:isolate}
+#pedigreeArt{position:relative;transform-origin:top left;padding:8px 0 28px;border-radius:9px;isolation:isolate;box-shadow:0 12px 60px #03091265,0 0 40px #0e172884,inset 0 0 80px #0007,inset 0 0 0 1px #edbd65; background:radial-gradient(ellipse at 50% 10%,#23405673,transparent 37%),radial-gradient(ellipse at center,#102d39 1%,#0b202e 62%,#061420 98%)}
+#pedigreeArt:before,#pedigreeArt:after{pointer-events:none;content:'';position:absolute;inset:6px;z-index:-1;border-radius:5px;border:1px solid #dcad617a}
+#pedigreeArt:before{background-image:var(--fibre);mix-blend-mode:soft-light;opacity:.6}
+#pedigreeArt:after{inset:4px;outline:1px solid #d9a35538;outline-offset:-6px}
+#pedigreeArt .regalia{position:absolute;top:7px;left:50%;width:min(16%,174px);transform:translateX(-50%);filter:drop-shadow(0 4px 3px #000a) drop-shadow(0 0 19px #ffbe6136);z-index:2;pointer-events:none;animation:crestBloom .8s var(--snap) both}
+.corners{pointer-events:none;position:absolute;inset:0;z-index:0}
+.scrollwork{position:absolute;top:0;left:0;width:20%;max-width:326px;filter:drop-shadow(0 2px 2px #0008)}
+.scrollwork:nth-child(2){left:auto;right:0;transform:scaleX(-1)}
+.scrollwork:nth-child(n+3){top:auto;bottom:0;transform:scaleY(-1);width:18.2%}
+.scrollwork:last-child{left:auto;right:0;transform:scale(-1)}
+.timber{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none;filter:drop-shadow(0 2px 1px #0005)}
+.timber [data-to]{transition:opacity .38s}
+.sun{stroke-dasharray:15 95;stroke-dashoffset:16;opacity:0;animation:gild 2.2s var(--snap) .24s both}
+.tracing [data-to].lit .sun{animation:gleam 2.7s ease-in-out infinite}
+.tracing [data-to]:not(.lit){opacity:.32}
+@keyframes gild{0%{stroke-dashoffset:16;opacity:0}32%{opacity:.95}to{stroke-dashoffset:-100;opacity:0}}
+@keyframes gleam{0%{stroke-dashoffset:16;opacity:0}33%{opacity:1}90%,100%{stroke-dashoffset:-100;opacity:.2}}
+@keyframes crestBloom{from{opacity:.2;transform:translateX(-50%) scale(.88)}to{opacity:1;transform:translateX(-50%)}}
+@keyframes leafTurn{from{opacity:.1;filter:brightness(1.7)}to{opacity:1;filter:brightness(1)}}
+.generation{position:relative;display:block;height:156px;pointer-events:none}
+.generation h3,.whose{display:none}
+.generation .twins{display:contents}
+.g0{height:162px}
+.g1{height:122px}
+.g2{height:136px}
+.g4{height:138px}
+.g5{height:137px}
+.leafSpot{position:absolute;top:50%;left:var(--u);transform:translate(-50%,-50%);width:min(11.52%,186px);pointer-events:auto;animation:leafTurn .7s var(--snap) calc(55ms * var(--gy) + var(--order) * 15ms) backwards}
+.g0 .leafSpot{width:min(20.5%,300px);top:46%}
+.g1 .leafSpot{width:min(22%,310px);top:55%}
+.g2 .leafSpot{width:min(20.5%,265px)}
+.partial .generation:not(.g0,.g1,.g2) .leafSpot{width:min(16.5%,210px)}
+.heir{position:relative;width:100%;min-height:88px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:11px 5px 10px;border:1.3px solid transparent;border-radius:9px 2px;box-shadow:0 5px 10px #0006,inset 0 0 13px #05142188;transition:box-shadow .35s,opacity .25s,color .22s;line-height:1.05;background:linear-gradient(155deg,#223949,#122634 45%,#142c3a 90%,#1d3440) padding-box,var(--foil) border-box}
+.heir:before{content:'';position:absolute;inset:3px;border:1px solid #eeb5664a;border-radius:6px 1px;pointer-events:none}
+.heir:after{content:'';position:absolute;inset:4px;border-radius:6px 1px;background:linear-gradient(116deg,transparent 30%,#ffe6a931 46%,#ffeece45 48%,transparent 61%) 120% 0/320% 100% no-repeat;pointer-events:none;transition:background-position .86s var(--snap)}
+.wall{position:absolute;top:-3px;left:calc(50% - 3px);width:6px;height:6px;transform:rotate(45deg);background:var(--foil);box-shadow:0 0 0 1px #5a371a}
+.wall.bottom{top:auto;bottom:-3px}
+.heir.level0,.heir.level1,.heir.level2{gap:7px;border-radius:15px 3px;padding:13px 7px}
+.heir.level0{background:radial-gradient(ellipse at 50% 0,#34536a 0,#173348 56%,#102338) padding-box,var(--foil) border-box;border-width:2px;min-height:108px;box-shadow:inset 0 1px 11px #ffffdd24,0 4px 14px #0007,0 0 25px #f8c35a1a}
+.heir.level0:before,.heir.level1:before,.heir.level2:before{border-color:#efca817c;border-radius:12px 2px;inset:4px}
+.heir.level0 .wall,.heir.level1 .wall{width:8px;height:8px;left:calc(50% - 4px);top:-5px}
+.heir.level0 .wall.bottom,.heir.level1 .wall.bottom{top:auto;bottom:-5px}
+.heir .fullName{display:block;font:400 clamp(1.08rem,1.34vw,1.42rem)/1 var(--serif);letter-spacing:-.014em;text-wrap:balance;-webkit-text-stroke:.31px;color:#fff5dd;text-shadow:0 2px 3px #030d1b;overflow-wrap:anywhere}
+.level0 .fullName{font-size:clamp(1.94rem,2.57vw,2.8rem);color:#ffe4a7;letter-spacing:-.03em}
+.level1 .fullName{font-size:clamp(1.49rem,1.92vw,2.1rem)}
+.level2 .fullName{font-size:clamp(1.32rem,1.67vw,1.9rem)}
+.heir .yrs{font-size:clamp(.7rem,.83vw,.85rem);color:#dfdacb;line-height:1.24}
+.heir .qual{line-height:1.15;color:#ffcf7e;font:700 .61rem/1.2 DM,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.tracing .heir:not(.lit){opacity:.64}
+.heir.lit,.heir:hover,.heir:focus-visible{box-shadow:0 0 20px #fdc47945,0 3px 8px #0006,inset 0 0 13px #ffdc9336;outline:1px solid #f1c477;outline-offset:1px}
+.heir:hover:after,.heir:focus-visible:after{background-position:-20% 0}
+.heir:hover .fullName,.heir:focus-visible .fullName{color:#ffe19e}
+/* Flags are built from SVG symbols. Keep secondary flags smaller without changing a flag's meaning. */
+.flagset{display:flex;gap:5px;align-items:center;justify-content:center;isolation:isolate}
+.ensign{position:relative;width:18px;height:11px;flex:none;display:inline-block;border-radius:1px;box-shadow:0 0 0 .7px #ffdf8d9e,0 2px 4px #0004;overflow:hidden}
+.ensign svg{display:block}
+.ensign:after{content:'';position:absolute;inset:0;background:linear-gradient(103deg,#15110930,transparent 8%,#fff6df77 22%,#0002 45%,#fffff12e 61%,#0003 83%,#ffffff36);mix-blend-mode:hard-light}
+.ensign:first-child{width:24px;height:14px}
+:is(.level1,.level2) .ensign:first-child{width:30px;height:18px}
+.level0 .flagset{display:grid;grid-template-columns:repeat(3,auto);gap:6px;justify-items:center}
+.level0 .ensign:first-child{grid-row:1;grid-column:1/-1;width:47px;height:25px}
+.level0 .ensign:not(:first-child){width:22px;height:13px}
+
+/* At reading size on a phone each pair retains the name of its child. */
+#pedigreeArt.paired{padding:109px 16px 38px}
+.paired .regalia{width:102px!important}
+.paired .scrollwork{width:32%;max-width:200px}
+.paired .scrollwork:nth-child(n+3){width:17%}
+.paired .generation{display:grid;gap:22px;height:auto;margin:auto;max-width:580px}
+.paired .generation+.generation{margin-top:22px}
+.paired .generation:not(.g0) h3{display:flex;gap:16px;align-items:center;justify-content:center;text-align:center;font-size:clamp(1.48rem,5.5vw,1.88rem);letter-spacing:0;color:var(--champ)}
+.paired .generation:not(.g0) h3:before,.paired .generation:not(.g0) h3:after{content:'';display:block;flex:1;height:1px;background:linear-gradient(90deg,transparent,#c59b58)}
+.paired .generation:not(.g0) h3:after{transform:scaleX(-1)}
+.paired .twins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;position:relative}
+.paired .whose{display:block;grid-column:1/-1;text-align:center;font-size:.85rem;color:#e5d9c7;padding:0 0 25px}
+.paired .leafSpot{width:auto!important;position:relative;transform:none;inset:auto}
+.paired .leafSpot:only-of-type{grid-column:1/-1;width:55%!important;justify-self:center}
+.paired .heir{height:100%;padding:12px 6px}
+.paired .level0{min-height:113px}
+.paired .fullName{font-size:clamp(1.14rem,4.6vw,1.48rem);line-height:1.03}
+.paired .level0 .fullName{font-size:clamp(1.5rem,6.25vw,2.2rem)}
+.paired .level1 .fullName{font-size:clamp(1.32rem,5vw,1.76rem)}
+.paired .yrs{font-size:.8rem}
+.paired .qual{font-size:.68rem}
+.readingTree,.waypoints,.wider{width:94%;margin:auto}
+.readingTree{padding:18px 0 20px;gap:14px;justify-content:space-between;font-size:.93rem;color:#d9d9d0}
+.readingTree div{gap:24px}
+.readingTree div span{gap:9px}
+.readingTree i{width:26px;border-top:2px solid #dcb46e}
+.readingTree span:nth-child(2) i{border-top-style:dashed}
+.readingTree span:nth-child(3) i{border-top-style:dotted}
+.waypoints{gap:26px;padding:12px 0;border-block:1px solid var(--line);flex-wrap:wrap}
+.waypoints span{flex:1}
+.waypoints button,.waypoints .bookfile,.returnTree{font:400 .96rem/1.3 DM,sans-serif;min-height:44px;color:var(--gold);display:inline-flex;align-items:center;gap:8px;text-decoration:none;margin:0}
+.waypoints :is(button,a):hover,.returnTree:hover{color:white}
+.wider{padding-top:clamp(42px,6vw,88px);scroll-margin-top:20px;outline:0}
+.subhead{justify-content:space-between;gap:14px;margin-bottom:22px}
+.wider h2{font-size:clamp(2.75rem,4.6vw,4.9rem);letter-spacing:-.04em}
+.kinships,.evidenceGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 34px}
+.kinship,.clue,.ped-mini button{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;text-align:left;border-top:1px solid #dfbd814a;padding:1.4rem 0 1.6rem;position:relative}
+.kinship{gap:.54rem}
+.kinship:before,.clue:before,.ped-mini button:before{content:'';position:absolute;top:-1px;left:0;width:100%;height:1px;background:#edc480;transform-origin:left;transform:scaleX(0);transition:transform .42s var(--snap)}
+.kinship:hover:before,.clue:hover:before,.ped-mini button:hover:before{transform:scaleX(1)}
+.wider strong{display:block;font-size:clamp(1.52rem,2.08vw,2.18rem);line-height:1.06;text-wrap:balance}
+.wider button:hover strong{color:var(--gold)}
+.children,.explain,.clue span span,.loose p,.ped-mini small{font:400 1rem/1.65 DM,sans-serif;color:#d1d7d5}
+.children span:not(:last-child):after{content:' · ';color:var(--gold)}
+.explain{max-width:70ch;margin-bottom:1.55rem;font-size:1.04rem}
+.loose{border-block:1px solid #dfbd815c;padding:2.3rem 0;display:grid;grid-template-columns:.95fr 1.05fr;gap:7%;align-items:center}
+.loose h3{font-size:clamp(2.45rem,3.42vw,4rem);margin:1rem 0}
+.loose p{max-width:50ch;margin:0 0 1.45rem}
+.ped-mini>span{display:block;margin-bottom:1rem}
+.ped-mini button{gap:.3rem;width:100%;padding:1rem 0 1rem 22px}
+.ped-mini button:after{content:'';position:absolute;top:1.55rem;left:0;width:7px;height:7px;background:var(--foil);transform:rotate(45deg)}
+.ped-mini strong{font-size:1.55rem}
+.ped-mini small{font-size:.91rem}
+.clueHeading{margin:2.6rem 0 1.3rem;font-size:clamp(2.1rem,2.9vw,3rem)}
+.evidenceGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.clue{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:20px}
+.clue strong{font-size:1.6rem;margin-bottom:6px}
+.clue time{color:var(--gold);font:bold 1.05rem DM,sans-serif;letter-spacing:.02em}
+.clue .icon{align-self:center;color:var(--gold)}
+.returnTree{margin:2rem auto 0;display:flex;padding:.6rem 1.2rem;border-bottom:1px solid var(--line)}
+/* A profile opens on the existing archive's reading paper. */
+.folio .lifeLine{color:#775022;margin-top:14px}
+.folio .chain{display:flex;gap:5px 8px;flex-wrap:wrap;font-size:.9rem;margin:20px 0;padding:12px 0;border-block:1px solid #815d3440}
+.chain span+span:before{content:'›';color:#876433;margin-right:8px}
+.medPhoto{float:right;width:clamp(98px,29%,184px);margin:3px 0 15px 18px;border:5px solid #fffaed;box-shadow:0 2px 11px #3a1f1738;transform:rotate(1.9deg)}
+.folio .primary{padding:.7rem 1.1rem;min-height:42px}
+.blood{clear:both}
+.kinLink{color:#684313;padding:.38rem .12rem;border-bottom:1px solid #956d36;margin:0 1.2rem .45rem 0;min-height:40px;text-align:left}
+.kinLink:hover{border-color:currentColor;color:#251e18}
+.originEntry{display:flex;gap:17px;padding:16px 0;border-top:1px solid #815d343d;align-items:flex-start}
+.originEntry .ensign:first-child{width:38px;height:23px;margin-top:3px}
+.originEntry p{margin:.25rem 0 0;font-size:1rem;line-height:1.6}
+@media(max-width:1140px){
+ .r-title{display:grid;gap:8px}
+ .kinships{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .readingTree,.waypoints,.wider,.heritageHeading{width:97%}
+ .readingTree,.readingTree div,.waypoints{gap:16px}
+}
+@media(max-width:820px){
+ .heritageHeading{display:block;text-align:center;padding:23px 0 18px}
+ .r-title{display:flex;justify-content:space-between;align-items:center}
+ .r-title h1{font-size:2.8rem}
+ .heraldTools{margin-top:17px;justify-content:center}
+ .readingTree,.loose{display:block}
+ .readingTree{text-align:center}
+ .readingTree div{justify-content:center;margin-top:9px}
+ .waypoints{justify-content:center;gap:0 1.4rem}
+ .waypoints span{display:none}
+ .waypoints button,.waypoints .bookfile{font-size:.9rem}
+ .evidenceGrid{grid-template-columns:1fr}
+ .ped-mini{margin-top:32px}
+ .subhead{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:580px){
+ .royal{width:100%;padding-bottom:24px}
+ #artFrame{width:calc(100% - 16px)}
+ .heritageHeading{width:calc(100% - 30px)}
+ .r-title h1{font-size:clamp(2.16rem,9.35vw,3.3rem)}
+ .r-title span{font-size:.61rem;letter-spacing:.1em;gap:.2rem;flex-direction:column;align-items:flex-end;line-height:1.28}
+ .r-title i{display:none}
+ .heraldTools{gap:6px;justify-content:space-between}
+ .heraldTools button,.prune{border-radius:6px;gap:5px;font-size:.83rem;min-width:0}
+ .heraldTools button{padding:0 8px;flex:1;white-space:nowrap}
+ .prune{flex:1.4}
+ .prune select{width:100%;padding:0 1.34rem 0 .56rem}
+ .prune .icon:first-child{display:none}
+ .prune .icon:last-child{right:.3rem}
+ .heraldTools button .icon{width:16px}
+ .royal .wider,.royal .readingTree,.royal .waypoints{width:90%}
+ .readingTree{font-size:.84rem}
+ .readingTree div{flex-wrap:wrap;gap:6px 10px;font-size:.79rem}
+ .readingTree div span{gap:5px}
+ .readingTree i{width:17px}
+ .waypoints{display:grid;grid-template-columns:1fr 1fr;justify-items:start;gap:6px}
+ .kinships{grid-template-columns:1fr}
+ .kinship{padding:1.1rem 0 1.25rem}
+ .kinship strong{font-size:1.64rem}
+ .wider h2{font-size:2.42rem}
+ .clue{gap:12px}
+ .clue strong{font-size:1.42rem}
+ .clue span span,.children{font-size:.94rem}
+ .ped-mini strong{font-size:1.4rem}
+}
+@media(max-width:385px){
+ .heraldTools button .icon{display:none}
+ .heraldTools button,.prune{font-size:.8rem}
+ .prune{flex:1.5}
+ .paired .twins{gap:0 9px}
+ #pedigreeArt.paired{padding-inline:13px}
+ .level0 .ensign:not(:first-child){width:18px}
+ .waypoints button,.waypoints .bookfile{font-size:.82rem}
+}
+@media(prefers-reduced-motion:reduce){#pedigreeArt *,#pedigreeArt *:after{animation:none!important;transition:none!important}}
+
+
+#artFrame.scaled{overflow:hidden;overflow:clip}
+#pedigreeArt.compact{padding:6px 0 12px}
+#pedigreeArt.compact .regalia{width:144px;top:8px}
+.compact .g0{height:144px}.compact .g1{height:102px}.compact .g2{height:118px}.compact .g3{height:132px}.compact .g4{height:126px}.compact .g5{height:114px}
+.compact .heir{min-height:80px;padding:9px 6px}
+.compact .level0{min-height:102px}
+.compact .level1{min-height:76px}
+.compact .level2{min-height:80px}
+.compact .scrollwork{max-width:262px}
+.compact .scrollwork:nth-child(n+3){max-width:199px}
+@media(min-width:1030px) and (max-height:1090px){
+ .heritageHeading{padding:17px 0 16px}
+ .r-title h1{font-size:clamp(2.65rem,3.95vw,3.72rem)}
+}
+@media(max-width:580px){
+ .r-title span{flex-direction:row;align-items:center;gap:7px;font-size:.6rem;letter-spacing:.08em}
+ .r-title i{display:block;width:3px;height:3px}
+ .waypoints .bookfile{grid-column:1/-1;justify-self:stretch;justify-content:center}
+}
+@media(max-width:355px){
+ .r-title h1{font-size:1.94rem}
+ .r-title span{font-size:.56rem;letter-spacing:.02em;gap:5px}
+ .paired .fullName{font-size:1.02rem}
+ .paired .level0 .fullName{font-size:1.4rem}
+}
+.plateTitle,.plateFoot{display:none}
+.ancestryPrint .royal .plateTitle,.ancestryPrint .royal .plateFoot{display:flex;align-items:baseline;justify-content:space-between}
+.ancestryPrint #main{display:block!important;page:pedigree}
+body.ancestryPrint{display:block!important;background:white!important;color:#14212b;min-height:0}
+body.ancestryPrint>:not(#main),.ancestryPrint .royal>:not(#artFrame,.plateTitle,.plateFoot,.mint){display:none!important}
+.ancestryPrint .royal{width:1360px;margin:auto;padding:0;zoom:.71;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.ancestryPrint #artFrame{width:100%}
+.ancestryPrint .heir{color:var(--ivory)}
+.ancestryPrint .plateTitle{padding:6px 2px 16px;font:400 44px/1.1 var(--serif);-webkit-text-stroke:.45px}
+.ancestryPrint .plateTitle span+span,.ancestryPrint .plateFoot{font:700 15px/1.4 DM,sans-serif;text-transform:uppercase;letter-spacing:.125em;-webkit-text-stroke:0}
+.ancestryPrint .plateFoot{font-size:13px;padding:10px 2px}
+.ancestryPrint .plateFoot span{font-weight:400;letter-spacing:0;text-transform:none;font-size:15px}
+.ancestryPrint .leafSpot,.ancestryPrint .sun,.ancestryPrint .regalia{animation:none}
+.ancestryPrint .fullName{font-size:20px}.ancestryPrint .level0 .fullName{font-size:35px}.ancestryPrint .level1 .fullName{font-size:26px}.ancestryPrint .level2 .fullName{font-size:22px}
+.ancestryPrint .yrs{font-size:12.8px}
+@page pedigree{size:landscape;margin:.23in}
+.heir .qual{font-size:.72rem;letter-spacing:.05em}
+.heir .yrs{font-size:clamp(.77rem,.87vw,.88rem)}
+.paired .yrs{font-size:.81rem}
+.ancestryPrint #pedigreeArt{box-shadow:inset 0 0 55px #0007,inset 0 0 0 1px #edbd65}
+@media(min-width:581px){.r-title span,.subhead>span,.royal .overline,.kinship>span:first-child,.ped-mini>span{font-size:.76rem}}
+
+.folio .lifeWork{font:700 .9rem/1.45 DM,sans-serif;letter-spacing:.035em;color:#705020;margin:1.2rem 0 .4rem;-webkit-text-stroke:0}
+.heir:is(.level0,.level1) .yrs{font-size:.79rem;color:#f4dcad}
+.compact .level0{gap:4px;padding:6px}
+.compact .level1{gap:4px;padding:7px}
+.compact .level0 .ensign:first-child{width:41px;height:22px}
+.paired .heir:is(.level0,.level1) .yrs{font-size:.74rem}
